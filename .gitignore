@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Spotter's input data is not redistributed: copy the provided files into data/ (see README)
+data/*.csv
